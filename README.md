@@ -1,30 +1,15 @@
-# llm-wiki 操作手册（简版）
+﻿# llm-wiki
 
-## 这个 skill 做什么
-把原始素材持续编译成结构化 wiki，并围绕 wiki 产出问答与分析结果。
+This repository has bilingual README files:
+- [中文说明](README.zh.md)
+- [English README](README.en.md)
 
-## 目录
-- `raw/`：原始素材，不直接改写。
-- `wiki/`：结构化知识页。
-- `outputs/`：问答、总结、分析。
-- `index.md`：页面目录。
-- `log.md`：操作日志。
-- `schema.md`：维护规则与页面模板。
+The project idea comes from Karpathy's llm-wiki.md:
+https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 
-## 使用方式
-1. 把素材放进 `raw/`。
-2. 读取 raw，提炼主题、概念、结论、冲突点。
-3. 将整理结果写入 `wiki/`。
-4. 更新 `index.md` 和 `log.md`。
-5. 针对 wiki 的问题写入 `outputs/`。
+The repository implements a three-layer workflow:
+- raw/ — source material
+- wiki/ — structured knowledge pages
+- outputs/ — Q&A and analysis outputs
 
-## 编译原则
-- 原始素材保留原样。
-- wiki 要结构化、可交叉引用、可持续维护。
-- 发现冲突或过时内容时，优先修订 wiki。
-- 不确定内容标记 `[待验证]`。
-
-## 输出要求
-- 简洁 markdown。
-- 结论直给。
-- 保留来源索引。
+See `schema.md` for the maintenance rules and page templates.
